@@ -1,0 +1,19 @@
+{
+  "expo": {
+    "name": "Thumby",
+    "slug": "thumby",
+    "version": "7.0.0",
+    "orientation": "default",
+    "userInterfaceStyle": "automatic",
+    "newArchEnabled": true,
+    "scheme": "thumby",
+    "plugins": [
+      "expo-router",
+      "expo-font",
+      "expo-asset"
+    ],
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
